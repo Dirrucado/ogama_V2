@@ -5,7 +5,7 @@ import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.DcMotorSimple;
 
-@TeleOp(name = "Mecanum TeleOp + Odometria", group = "TeleOp")
+@TeleOp(name = "codeTest", group = "TeleOp")
 public class codeTest extends LinearOpMode {
 
     // ---- Motores do drivetrain ----
