@@ -1,3 +1,6 @@
+##OLÁ!
+este repositório é o código meu pelo menos (provalvemente o Salvi tbm) mas eu peguei a sdk, taquei aqui e vou trabalhar em cima disso. 
+dai o salvi tbm trabalha no dele ou nesse daqui. to fazendo isso 3 da manha ent vai ter erros. mas obrigado por olhar meu trabalho :D
 ## NOTICE
 
 This repository contains the public FTC SDK for the DECODE (2025-2026) competition season.
