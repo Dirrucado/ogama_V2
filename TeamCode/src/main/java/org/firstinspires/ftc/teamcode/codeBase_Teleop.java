@@ -24,6 +24,7 @@ public class codeBase_Teleop extends LinearOpMode {
             leftBack.setPower(gamepad1.right_trigger);
             rightBack.setPower(gamepad1.right_trigger);
 
+
             }
         }
     }
